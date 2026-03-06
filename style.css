@@ -1,0 +1,61 @@
+body {
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+.container {
+  width: 40vw;
+  height: 70vh;
+  background-color: aliceblue;
+  margin-top: 120px;
+  margin-left: 450px;
+  padding: 20px;
+  padding-left: 60px;
+  border-radius: 20px;
+}
+.container h1 {
+  font-size: 32px;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.container input {
+  width: 470px;
+  height: 50px;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-left: 15px;
+}
+.container button {
+  width: 250px;
+  height: 50px;
+  background-color: green;
+  color: white;
+  font-weight: bolder;
+  font-size: large;
+  display: block;
+  margin: 20px auto;
+}
+#qrcode {
+  background-color: rgb(229, 229, 247);
+  width: 550px;
+  height: 280px;
+  margin: 20px auto;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.4s ease;
+    text-align: center;
+    margin-top: 15px;
+}
+
+#qrcode.show{
+    max-height: 200px;
+    opacity: 1;
+    transform: scale(1);
+}
